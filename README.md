@@ -68,15 +68,7 @@ but local.
 Emulator data normally disappears when you stop `npm run emulators`. This project is set
 up to save it to a local `.emulator-data/` folder on exit and reload it next time
 automatically (see the `emulators` script in `package.json`), so your test tasks and fake
-login accounts stick around. Delete that folder any time you want a clean slate.
-
-## Project structure
-
-```
-src/
-  firebase/config.ts     Connects to Firebase (emulators in dev, real project when deployed)
-  composables/useAuth.ts Shared login state (log in with Google, log out)
-  types/Task.ts           TypeScript shape of a to-do item
+login accounts stick around. npmgit s  types/Task.ts           TypeScript shape of a to-do item
   router/index.ts         Pages and the "must be logged in" guard
   components/NavBar.vue   Top navigation bar
   views/
